@@ -1,2 +1,2 @@
 # PORTFOLIO
-a full fledge portfolio with every details
+a full fledge portfolio with every details with node js backend
