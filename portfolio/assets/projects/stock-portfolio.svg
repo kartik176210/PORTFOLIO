@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340" role="img" aria-labelledby="title desc">
+  <title id="title">Stock portfolio dashboard preview</title>
+  <desc id="desc">Dark dashboard mockup with portfolio value cards and a rising chart.</desc>
+  <rect width="560" height="340" rx="22" fill="#0b0f14"/>
+  <rect x="22" y="22" width="516" height="296" rx="18" fill="#121821" stroke="#263241"/>
+  <circle cx="48" cy="48" r="5" fill="#f2725a"/>
+  <circle cx="66" cy="48" r="5" fill="#f2b84b"/>
+  <circle cx="84" cy="48" r="5" fill="#5eead4"/>
+  <text x="110" y="53" fill="#8997a6" font-family="JetBrains Mono, monospace" font-size="12">portfolio.live</text>
+  <rect x="42" y="82" width="138" height="70" rx="12" fill="#19212c"/>
+  <rect x="204" y="82" width="138" height="70" rx="12" fill="#19212c"/>
+  <rect x="366" y="82" width="132" height="70" rx="12" fill="#19212c"/>
+  <text x="58" y="109" fill="#8997a6" font-family="Inter, sans-serif" font-size="12">Total value</text>
+  <text x="58" y="136" fill="#e7edf3" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">$42,810</text>
+  <text x="220" y="109" fill="#8997a6" font-family="Inter, sans-serif" font-size="12">Day gain</text>
+  <text x="220" y="136" fill="#5eead4" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">+4.8%</text>
+  <text x="382" y="109" fill="#8997a6" font-family="Inter, sans-serif" font-size="12">Holdings</text>
+  <text x="382" y="136" fill="#e7edf3" font-family="Space Grotesk, sans-serif" font-size="24" font-weight="700">18</text>
+  <rect x="42" y="178" width="456" height="108" rx="12" fill="#19212c"/>
+  <path d="M62 258 L102 238 L142 246 L182 212 L222 224 L262 184 L302 202 L342 170 L382 190 L422 154 L478 166" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M62 258 L102 238 L142 246 L182 212 L222 224 L262 184 L302 202 L342 170 L382 190 L422 154 L478 166 L478 286 L62 286 Z" fill="#5eead4" opacity=".08"/>
+  <g fill="#263241">
+    <rect x="62" y="212" width="416" height="1"/>
+    <rect x="62" y="248" width="416" height="1"/>
+  </g>
+</svg>

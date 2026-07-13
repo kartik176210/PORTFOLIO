@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kartik Thakur — Full Stack Web Developer</title>
+<meta name="description" content="Portfolio of Kartik Thakur, Full Stack Web Developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- progress bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">KT<span>.</span></a>
+  <nav class="nav__links">
+    <a href="#about"><span class="num">01</span>about</a>
+    <a href="#stack"><span class="num">02</span>stack</a>
+    <a href="#work"><span class="num">03</span>work</a>
+    <a href="#timeline"><span class="num">04</span>history</a>
+    <a href="#contact"><span class="num">05</span>contact</a>
+  </nav>
+  <a href="#contact" class="nav__cta">let's talk</a>
+  <button class="nav__burger" id="burger" aria-label="menu"><span></span><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">about</a>
+  <a href="#stack">stack</a>
+  <a href="#work">work</a>
+  <a href="#timeline">history</a>
+  <a href="#contact">contact</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__grid"></div>
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+    </div>
+
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow">root@kartik:~$ whoami</p>
+        <h1 class="hero__title">
+          Kartik Thakur builds
+          <span class="hero__title-rotate">
+            <span class="rotate-item" data-show="true">full‑stack apps.</span>
+            <span class="rotate-item">clean APIs.</span>
+            <span class="rotate-item">real interfaces.</span>
+          </span>
+        </h1>
+        <p class="hero__sub">BCA graduate from Lovely Professional University, currently shipping projects across React, Node.js, Python and PHP — turning data and ideas into working software, not just slides.</p>
+        <div class="hero__cta-row">
+          <a href="#work" class="btn btn--primary">View the work <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero__editor" id="heroEditor">
+        <div class="editor__bar">
+          <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+          <span class="editor__filename">kartik.json</span>
+        </div>
+        <pre class="editor__body"><code><span class="tok-punc">{</span>
+  <span class="tok-key">"name"</span><span class="tok-punc">:</span> <span class="tok-str">"Kartik Thakur"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"role"</span><span class="tok-punc">:</span> <span class="tok-str">"Full Stack Web Developer"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"location"</span><span class="tok-punc">:</span> <span class="tok-str">"Kangra, H.P."</span><span class="tok-punc">,</span>
+  <span class="tok-key">"education"</span><span class="tok-punc">:</span> <span class="tok-str">"BCA @ LPU"</span><span class="tok-punc">,</span>
+  <span class="tok-key">"stack"</span><span class="tok-punc">:</span> <span class="tok-punc">[</span><span class="tok-str">"React"</span><span class="tok-punc">,</span> <span class="tok-str">"Node"</span><span class="tok-punc">,</span> <span class="tok-str">"Python"</span><span class="tok-punc">,</span> <span class="tok-str">"PHP"</span><span class="tok-punc">]</span><span class="tok-punc">,</span>
+  <span class="tok-key">"status"</span><span class="tok-punc">:</span> <span class="tok-str typing" id="typingStatus"></span>
+<span class="tok-punc">}</span></code></pre>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">01 — about</p>
+      <h2 class="section-title">Trained to ship, not just to study.</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__copy reveal">
+        <p>I'm a BCA student at <strong>Lovely Professional University</strong>, Jalandhar, building toward a career as a Full Stack Developer. I like projects that have a real backend behind them — auth, databases, CRUD, the parts that make an app actually work instead of just look like it does.</p>
+        <p>My stack spans <strong>React.js, Node.js, PHP and Python</strong> on top of SQL databases, with a habit of integrating real APIs rather than mocking data. Recently I've been pushing into more advanced front-end work — animation, interaction design, and architecture decisions like when to move from localStorage to a proper Node + Express + SQL backend.</p>
+        <div class="about__facts">
+          <div class="fact">
+            <span class="fact__num">05</span>
+            <span class="fact__label">shipped projects</span>
+          </div>
+          <div class="fact">
+            <span class="fact__num">02</span>
+            <span class="fact__label">certifications</span>
+          </div>
+          <div class="fact">
+            <span class="fact__num">02</span>
+            <span class="fact__label">languages spoken</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about__card reveal">
+        <div class="id-card">
+          <div class="id-card__top">
+            <span class="id-card__tag">DEV.ID</span>
+            <span class="id-card__tag id-card__tag--live">ACTIVE</span>
+          </div>
+          <div class="id-card__photo">
+            <img src="assets/kartik.jpg" alt="Portrait of Kartik Thakur">
+          </div>
+          <div class="id-card__name">Kartik Thakur</div>
+          <div class="id-card__role">Full Stack Web Developer</div>
+          <ul class="id-card__list">
+            <li><span>Based in</span><b>Kangra, Himachal Pradesh</b></li>
+            <li><span>Studying at</span><b>Lovely Professional University</b></li>
+            <li><span>Email</span><b>kartikthakur9462@gmail.com</b></li>
+            <li><span>Phone</span><b>+91 74281 46915</b></li>
+            <li><span>Languages</span><b>English, Hindi</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="stack" id="stack">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">02 — stack</p>
+      <h2 class="section-title">The tools I reach for.</h2>
+    </div>
+
+    <div class="stack__columns">
+      <div class="stack__col reveal">
+        <h3>Frontend</h3>
+        <ul class="bars">
+          <li><span class="bars__label">React.js</span><span class="bars__track"><span class="bars__fill" style="--w:90%"></span></span></li>
+          <li><span class="bars__label">JavaScript</span><span class="bars__track"><span class="bars__fill" style="--w:88%"></span></span></li>
+          <li><span class="bars__label">HTML / CSS</span><span class="bars__track"><span class="bars__fill" style="--w:92%"></span></span></li>
+          <li><span class="bars__label">Angular</span><span class="bars__track"><span class="bars__fill" style="--w:70%"></span></span></li>
+          <li><span class="bars__label">Ionic</span><span class="bars__track"><span class="bars__fill" style="--w:65%"></span></span></li>
+        </ul>
+      </div>
+      <div class="stack__col reveal">
+        <h3>Backend &amp; Data</h3>
+        <ul class="bars">
+          <li><span class="bars__label">Node.js</span><span class="bars__track"><span class="bars__fill" style="--w:82%"></span></span></li>
+          <li><span class="bars__label">PHP</span><span class="bars__track"><span class="bars__fill" style="--w:80%"></span></span></li>
+          <li><span class="bars__label">Python</span><span class="bars__track"><span class="bars__fill" style="--w:85%"></span></span></li>
+          <li><span class="bars__label">MySQL / SQL</span><span class="bars__track"><span class="bars__fill" style="--w:84%"></span></span></li>
+          <li><span class="bars__label">REST APIs</span><span class="bars__track"><span class="bars__fill" style="--w:86%"></span></span></li>
+        </ul>
+      </div>
+      <div class="stack__col reveal">
+        <h3>Languages &amp; Concepts</h3>
+        <div class="chips">
+          <span class="chip">C</span>
+          <span class="chip">C++</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">PHP</span>
+          <span class="chip">Python</span>
+          <span class="chip">CRUD Operations</span>
+          <span class="chip">Responsive Design</span>
+          <span class="chip">Authentication</span>
+          <span class="chip">API Integration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">03 — work</p>
+      <h2 class="section-title">Selected projects.</h2>
+    </div>
+
+    <div class="projects">
+
+      <article class="project reveal">
+        <div class="project__index">P.01</div>
+        <div class="project__body">
+          <div class="project__top">
+            <h3>Live Stock Portfolio Analysis System</h3>
+            <div class="project__tags">
+              <span>Python</span><span>React</span><span>Data Viz</span>
+            </div>
+          </div>
+          <p>A real-time stock portfolio analysis platform for tracking holdings and visualizing performance — built to turn raw market data into something a portfolio owner can actually read at a glance.</p>
+          <div class="project__meta">
+            <div><span>Role</span><b>Full stack build</b></div>
+            <div><span>Focus</span><b>Live data + visualization</b></div>
+          </div>
+          <div class="project__links">
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">Live demo</a>
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">GitHub</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <img src="assets/projects/stock-portfolio.svg" alt="Live Stock Portfolio Analysis System dashboard preview" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__index">P.02</div>
+        <div class="project__body">
+          <div class="project__top">
+            <h3>Attendance Management System</h3>
+            <div class="project__tags">
+              <span>Web App</span><span>CRUD</span><span>SQL</span>
+            </div>
+          </div>
+          <p>A web-based system for maintaining and tracking student attendance records efficiently — replacing manual registers with structured, searchable records.</p>
+          <div class="project__meta">
+            <div><span>Role</span><b>Full stack build</b></div>
+            <div><span>Focus</span><b>Records, CRUD, reporting</b></div>
+          </div>
+          <div class="project__links">
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">Live demo</a>
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">GitHub</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <img src="assets/projects/attendance-management.svg" alt="Attendance Management System dashboard preview" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__index">P.03</div>
+        <div class="project__body">
+          <div class="project__top">
+            <h3>University Management System</h3>
+            <div class="project__tags">
+              <span>PHP</span><span>MySQL</span><span>Role Auth</span>
+            </div>
+          </div>
+          <p>LPU eConnect-style university portal with student, faculty and admin flows for login, dashboards, attendance, faculty records, notices, fees and course summaries.</p>
+          <div class="project__meta">
+            <div><span>Role</span><b>Full stack build</b></div>
+            <div><span>Focus</span><b>Role dashboards + attendance</b></div>
+          </div>
+          <div class="project__links">
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">Live demo</a>
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">GitHub</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <img src="assets/projects/university-management.svg" alt="University Management System dashboard preview" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__index">P.04</div>
+        <div class="project__body">
+          <div class="project__top">
+            <h3>Donation Management System</h3>
+            <div class="project__tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Database</span>
+            </div>
+          </div>
+          <p>A web platform for recording donations and donors end-to-end — capturing contributions, tracking campaigns, and keeping a transparent, searchable record backed by a real database instead of spreadsheets.</p>
+          <div class="project__meta">
+            <div><span>Role</span><b>Full stack build</b></div>
+            <div><span>Focus</span><b>Forms, records, transparency</b></div>
+          </div>
+          <div class="project__links">
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">Live demo</a>
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">GitHub</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <img src="assets/projects/donation-management.svg" alt="Donation Management System dashboard preview" loading="lazy">
+        </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project__index">P.05</div>
+        <div class="project__body">
+          <div class="project__top">
+            <h3>Attendance Pro</h3>
+            <div class="project__tags">
+              <span>Python</span><span>Flask</span><span>Database</span>
+            </div>
+          </div>
+          <p>A Flask-powered evolution of attendance tracking, with server-rendered routes, a proper database layer, and structured endpoints for marking, editing, and reporting attendance across classes.</p>
+          <div class="project__meta">
+            <div><span>Role</span><b>Backend-focused build</b></div>
+            <div><span>Focus</span><b>Flask routes + DB schema</b></div>
+          </div>
+          <div class="project__links">
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">Live demo</a>
+            <a href="#" class="project-link project-link--disabled" aria-disabled="true">GitHub</a>
+          </div>
+        </div>
+        <div class="project__visual">
+          <img src="assets/projects/attendance-pro.svg" alt="Attendance Pro dashboard preview" loading="lazy">
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="timeline" id="timeline">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">04 — history</p>
+      <h2 class="section-title">Education &amp; certifications.</h2>
+    </div>
+
+    <div class="timeline__list">
+      <div class="t-item reveal">
+        <div class="t-item__date">2023 — Present</div>
+        <div class="t-item__dot"></div>
+        <div class="t-item__body">
+          <h4>Bachelor of Computer Applications</h4>
+          <p>Lovely Professional University, Jalandhar, Punjab</p>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-item__date">2022 — 2025</div>
+        <div class="t-item__dot"></div>
+        <div class="t-item__body">
+          <h4>12th — Non-Medical</h4>
+          <p>D.A.V. Sr. Sec. Public School, Manai, Kangra, H.P.</p>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-item__date">Certification</div>
+        <div class="t-item__dot"></div>
+        <div class="t-item__body">
+          <h4>PHP Certification</h4>
+          <p>Web development with PHP fundamentals</p>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-item__date">Certification</div>
+        <div class="t-item__dot"></div>
+        <div class="t-item__body">
+          <h4>Web Developer Certification</h4>
+          <p>Core web development practices</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__inner reveal">
+      <p class="section-eyebrow">05 — contact</p>
+      <h2 class="contact__title">Got something worth building? <br>Let's talk.</h2>
+      <p class="contact__sub">Open to Full Stack Developer roles and freelance project work.</p>
+
+      <div class="contact__grid">
+        <form class="contact__form" id="contactForm">
+          <div class="field">
+            <input type="text" id="cName" name="name" required>
+            <label for="cName">Your name</label>
+          </div>
+          <div class="field">
+            <input type="email" id="cEmail" name="email" required>
+            <label for="cEmail">Your email</label>
+          </div>
+          <div class="field">
+            <textarea id="cMessage" name="message" rows="4" required></textarea>
+            <label for="cMessage">Message</label>
+          </div>
+          <button type="submit" class="btn btn--primary">Send message
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="contact__note" id="formNote">Messages are sent to the local Express backend. View them at <a href="/messages">/messages</a>.</p>
+        </form>
+
+        <div class="contact__direct">
+          <a class="direct-link" href="mailto:kartikthakur9462@gmail.com">
+            <span class="direct-link__label">Email</span>
+            <span class="direct-link__value">kartikthakur9462@gmail.com</span>
+          </a>
+          <a class="direct-link" href="tel:+917428146915">
+            <span class="direct-link__label">Phone</span>
+            <span class="direct-link__value">+91 74281 46915</span>
+          </a>
+          <div class="direct-link direct-link--static">
+            <span class="direct-link__label">Location</span>
+            <span class="direct-link__value">Kangra, Himachal Pradesh, India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Kartik Thakur — built from scratch, no template.</span>
+  <a href="/messages" class="footer__top">View messages</a>
+  <a href="#top" class="footer__top">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

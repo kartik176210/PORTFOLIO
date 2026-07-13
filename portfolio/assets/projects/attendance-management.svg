@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340" role="img" aria-labelledby="title desc">
+  <title id="title">Attendance management dashboard preview</title>
+  <desc id="desc">Attendance dashboard mockup with student rows and status chips.</desc>
+  <rect width="560" height="340" rx="22" fill="#0b0f14"/>
+  <rect x="24" y="24" width="512" height="292" rx="18" fill="#121821" stroke="#263241"/>
+  <rect x="48" y="52" width="136" height="236" rx="14" fill="#19212c"/>
+  <text x="70" y="88" fill="#e7edf3" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700">Attendance</text>
+  <rect x="70" y="116" width="86" height="12" rx="6" fill="#5eead4" opacity=".9"/>
+  <rect x="70" y="146" width="74" height="10" rx="5" fill="#8997a6" opacity=".45"/>
+  <rect x="70" y="174" width="94" height="10" rx="5" fill="#8997a6" opacity=".45"/>
+  <rect x="70" y="202" width="64" height="10" rx="5" fill="#8997a6" opacity=".45"/>
+  <rect x="210" y="54" width="278" height="42" rx="10" fill="#19212c"/>
+  <text x="230" y="81" fill="#8997a6" font-family="JetBrains Mono, monospace" font-size="12">Class BCA-6A / 92% present</text>
+  <g font-family="Inter, sans-serif" font-size="13">
+    <rect x="210" y="116" width="278" height="34" rx="9" fill="#19212c"/>
+    <text x="228" y="138" fill="#e7edf3">Aarav Sharma</text>
+    <rect x="410" y="125" width="56" height="16" rx="8" fill="#5eead4" opacity=".16"/>
+    <text x="420" y="138" fill="#5eead4">Present</text>
+    <rect x="210" y="164" width="278" height="34" rx="9" fill="#19212c"/>
+    <text x="228" y="186" fill="#e7edf3">Diya Mehta</text>
+    <rect x="410" y="173" width="56" height="16" rx="8" fill="#5eead4" opacity=".16"/>
+    <text x="420" y="186" fill="#5eead4">Present</text>
+    <rect x="210" y="212" width="278" height="34" rx="9" fill="#19212c"/>
+    <text x="228" y="234" fill="#e7edf3">Kabir Singh</text>
+    <rect x="410" y="221" width="56" height="16" rx="8" fill="#f2725a" opacity=".16"/>
+    <text x="420" y="234" fill="#f2725a">Absent</text>
+    <rect x="210" y="260" width="278" height="34" rx="9" fill="#19212c"/>
+    <text x="228" y="282" fill="#e7edf3">Nisha Verma</text>
+    <rect x="410" y="269" width="56" height="16" rx="8" fill="#5eead4" opacity=".16"/>
+    <text x="420" y="282" fill="#5eead4">Present</text>
+  </g>
+</svg>

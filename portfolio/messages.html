@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kartik Thakur - Messages</title>
+<meta name="description" content="Local inbox for contact form submissions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .messages-page {
+    min-height: 100vh;
+    padding: 120px var(--pad) 80px;
+  }
+  .messages-shell {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .messages-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: end;
+    margin-bottom: 34px;
+    flex-wrap: wrap;
+  }
+  .messages-head h1 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.05;
+  }
+  .messages-meta {
+    font-family: var(--f-mono);
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .messages-list {
+    display: grid;
+    gap: 18px;
+  }
+  .message-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .message-card__top {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+  .message-card__name {
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  .message-card__email, .message-card__time, .message-empty {
+    font-family: var(--f-mono);
+    color: var(--muted);
+    font-size: 0.78rem;
+  }
+  .message-card__body {
+    color: var(--text);
+    white-space: pre-wrap;
+    line-height: 1.7;
+  }
+  .message-empty {
+    padding: 28px;
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+  }
+  .messages-actions {
+    margin-top: 26px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+<main class="messages-page">
+  <div class="messages-shell">
+    <div class="messages-head">
+      <div>
+        <p class="section-eyebrow">local inbox</p>
+        <h1>Messages from the contact form</h1>
+      </div>
+      <div class="messages-meta" id="messagesMeta">Loading...</div>
+    </div>
+
+    <div class="messages-list" id="messagesList">
+      <div class="message-empty">Loading saved messages...</div>
+    </div>
+
+    <div class="messages-actions">
+      <a class="btn btn--ghost" href="/">Back to portfolio</a>
+      <a class="btn btn--ghost" href="/api/contact" target="_blank" rel="noreferrer">Open JSON endpoint</a>
+    </div>
+  </div>
+</main>
+
+<script>
+  const messagesList = document.getElementById('messagesList');
+  const messagesMeta = document.getElementById('messagesMeta');
+
+  function escapeHtml(value) {
+    return String(value)
+      .replaceAll('&', '&amp;')
+      .replaceAll('<', '&lt;')
+      .replaceAll('>', '&gt;')
+      .replaceAll('"', '&quot;')
+      .replaceAll("'", '&#39;');
+  }
+
+  async function loadMessages() {
+    try {
+      const response = await fetch('/api/contact');
+      const data = await response.json();
+      const messages = Array.isArray(data.messages) ? data.messages : [];
+      messagesMeta.textContent = `${data.count ?? messages.length} message${messages.length === 1 ? '' : 's'}`;
+
+      if (!messages.length) {
+        messagesList.innerHTML = '<div class="message-empty">No messages yet. Submit the contact form and they will appear here.</div>';
+        return;
+      }
+
+      messagesList.innerHTML = messages.map((message) => `
+        <article class="message-card">
+          <div class="message-card__top">
+            <div>
+              <div class="message-card__name">${escapeHtml(message.name || 'Unknown')}</div>
+              <div class="message-card__email">${escapeHtml(message.email || '')}</div>
+            </div>
+            <div class="message-card__time">${escapeHtml(message.receivedAt || '')}</div>
+          </div>
+          <div class="message-card__body">${escapeHtml(message.message || '')}</div>
+        </article>
+      `).join('');
+    } catch (error) {
+      messagesMeta.textContent = 'Unable to load messages';
+      messagesList.innerHTML = `<div class="message-empty">${escapeHtml(error.message || 'Something went wrong.')}</div>`;
+    }
+  }
+
+  loadMessages();
+</script>
+</body>
+</html>

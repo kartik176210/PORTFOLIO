@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="340" viewBox="0 0 560 340" role="img" aria-labelledby="title desc">
+  <title id="title">Attendance Pro backend preview</title>
+  <desc id="desc">Backend-focused attendance app preview with Flask route snippets and reports.</desc>
+  <rect width="560" height="340" rx="22" fill="#0b0f14"/>
+  <rect x="26" y="26" width="508" height="288" rx="18" fill="#121821" stroke="#263241"/>
+  <rect x="52" y="56" width="236" height="228" rx="14" fill="#19212c"/>
+  <text x="72" y="90" fill="#8997a6" font-family="JetBrains Mono, monospace" font-size="12">routes.py</text>
+  <g font-family="JetBrains Mono, monospace" font-size="13">
+    <text x="72" y="128" fill="#5eead4">@app.route("/mark")</text>
+    <text x="72" y="154" fill="#f2b84b">def mark():</text>
+    <text x="92" y="180" fill="#e7edf3">db.save(student, status)</text>
+    <text x="92" y="206" fill="#e7edf3">return report()</text>
+  </g>
+  <rect x="320" y="56" width="162" height="92" rx="14" fill="#19212c"/>
+  <text x="340" y="90" fill="#8997a6" font-family="Inter, sans-serif" font-size="12">Today</text>
+  <text x="340" y="124" fill="#e7edf3" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="700">91%</text>
+  <rect x="320" y="172" width="162" height="112" rx="14" fill="#19212c"/>
+  <g fill="#5eead4">
+    <rect x="342" y="238" width="14" height="28" rx="4"/>
+    <rect x="370" y="218" width="14" height="48" rx="4"/>
+    <rect x="398" y="202" width="14" height="64" rx="4"/>
+    <rect x="426" y="226" width="14" height="40" rx="4"/>
+    <rect x="454" y="190" width="14" height="76" rx="4"/>
+  </g>
+</svg>
